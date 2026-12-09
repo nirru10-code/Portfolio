@@ -29,10 +29,8 @@ Each battery is an object of the Battery class.
 - Portfolio
   - README.md
   - Main
-   - Main.pde
-   - Battery.pde
-   - data 
-     - Dear Data.csv
-
-
+    - Main.pde
+    - Battery.pde
+    - data 
+      - Dear Data.csv
 
